@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terry Lin：PHP 與 JavaScript 開源專案</title>
+  <meta name="description" content="Terry Lin 的開源專案文件與示範：Shieldon PHP 防火牆、Sliderm JavaScript 輪播、Laravel Octane 效能評測等。">
+  <meta name="theme-color" content="#0d0f14">
+  <link rel="canonical" href="https://terrylinooo.github.io/zh-tw/">
+  <link rel="alternate" hreflang="en" href="https://terrylinooo.github.io/">
+  <link rel="alternate" hreflang="zh-Hant-TW" href="https://terrylinooo.github.io/zh-tw/">
+  <link rel="alternate" hreflang="zh-Hans-CN" href="https://terrylinooo.github.io/zh-cn/">
+  <link rel="alternate" hreflang="ja" href="https://terrylinooo.github.io/ja/">
+  <link rel="alternate" hreflang="ko" href="https://terrylinooo.github.io/ko/">
+  <link rel="alternate" hreflang="fr" href="https://terrylinooo.github.io/fr/">
+  <link rel="alternate" hreflang="de" href="https://terrylinooo.github.io/de/">
+  <link rel="alternate" hreflang="es" href="https://terrylinooo.github.io/es/">
+  <link rel="alternate" hreflang="pt" href="https://terrylinooo.github.io/pt/">
+  <link rel="alternate" hreflang="it" href="https://terrylinooo.github.io/it/">
+  <link rel="alternate" hreflang="ru" href="https://terrylinooo.github.io/ru/">
+  <link rel="alternate" hreflang="tr" href="https://terrylinooo.github.io/tr/">
+  <link rel="alternate" hreflang="ar" href="https://terrylinooo.github.io/ar/">
+  <link rel="alternate" hreflang="vi" href="https://terrylinooo.github.io/vi/">
+  <link rel="alternate" hreflang="id" href="https://terrylinooo.github.io/id/">
+  <link rel="alternate" hreflang="x-default" href="https://terrylinooo.github.io/">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Terry Lin：PHP 與 JavaScript 開源專案">
+  <meta property="og:description" content="Terry Lin 的開源專案文件與示範：Shieldon PHP 防火牆、Sliderm JavaScript 輪播、Laravel Octane 效能評測等。">
+  <meta property="og:url" content="https://terrylinooo.github.io/zh-tw/">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Terry Lin","url":"https://terryl.in","sameAs":["https://github.com/terrylinooo"]}</script>
+  <link rel="preload" href="../assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header>
+  <h1>Terry Lin <span>的 PHP 與 JavaScript 開源專案</span></h1>
+  <nav>
+    <a href="https://terryl.in/zh-tw/blog">Blog</a>
+    <a href="https://pcdiy.com/zh-tw">PCDIY</a>
+    <a href="https://github.com/terrylinooo">GitHub</a>
+    <details class="languages"><summary aria-label="語言: 繁體中文">繁體中文</summary><div><a href="../" lang="en" hreflang="en">English</a><a href="../zh-tw/" lang="zh-Hant-TW" hreflang="zh-Hant-TW" aria-current="true">繁體中文</a><a href="../zh-cn/" lang="zh-Hans-CN" hreflang="zh-Hans-CN">简体中文</a><a href="../ja/" lang="ja" hreflang="ja">日本語</a><a href="../ko/" lang="ko" hreflang="ko">한국어</a><a href="../fr/" lang="fr" hreflang="fr">Français</a><a href="../de/" lang="de" hreflang="de">Deutsch</a><a href="../es/" lang="es" hreflang="es">Español</a><a href="../pt/" lang="pt" hreflang="pt">Português</a><a href="../it/" lang="it" hreflang="it">Italiano</a><a href="../ru/" lang="ru" hreflang="ru">Русский</a><a href="../tr/" lang="tr" hreflang="tr">Türkçe</a><a href="../ar/" lang="ar" hreflang="ar">العربية</a><a href="../vi/" lang="vi" hreflang="vi">Tiếng Việt</a><a href="../id/" lang="id" hreflang="id">Bahasa Indonesia</a></div></details>
+    <button type="button" id="motion" data-play="播放動畫" hidden>暫停動畫</button>
+  </nav>
+</header>
+
+<main>
+  <article class="shieldon">
+    <div class="art" aria-hidden="true"><div class="stack"><i class="plane" style="--i:0"><b>驗證碼</b></i><i class="plane" style="--i:1"><b>探測陷阱</b></i><i class="plane" style="--i:2"><b>蜜罐陷阱</b></i><i class="plane" style="--i:3"><b>行為過濾器</b></i><i class="plane" style="--i:4"><b>邊緣與 IP 規則</b></i><i class="dot " style="--x:24%;--y:64%;--d:0s;--stop:4"></i><i class="dot " style="--x:70%;--y:30%;--d:0.9s;--stop:3"></i><i class="dot " style="--x:46%;--y:78%;--d:1.7s;--stop:2"></i><i class="dot ok" style="--x:60%;--y:56%;--d:2.5s;--stop:-1"></i><i class="dot " style="--x:34%;--y:36%;--d:3.2s;--stop:4"></i><i class="dot " style="--x:80%;--y:70%;--d:3.9s;--stop:1"></i><i class="dot " style="--x:54%;--y:22%;--d:4.6s;--stop:0"></i><i class="dot " style="--x:20%;--y:84%;--d:5.3s;--stop:3"></i></div></div>
+    <div class="text">
+      <h2><a href="https://terrylinooo.github.io/shieldon/zh-tw/">Shieldon</a></h2>
+      <p>裝在 PHP 或 Laravel 應用程式裡的防火牆。惡意請求會被五層防護擋下，正常請求照常通過。</p>
+      <code dir="ltr">composer require shieldon/shieldon</code>
+      <p class="links"><a class="go" href="https://terrylinooo.github.io/shieldon/zh-tw/">閱讀文件</a> <a href="https://github.com/terrylinooo/shieldon">原始碼</a></p>
+    </div>
+  </article>
+
+  <article class="sliderm">
+    <div class="art" aria-hidden="true"><div class="cube"><i style="background-image:url(../assets/kitten.webp)"></i><i style="background-image:url(../assets/lighthouse.webp)"></i><i style="background-image:url(../assets/lake.webp)"></i><i style="background-image:url(../assets/forest.webp)"></i><i style="background-image:url(../assets/street.webp)"></i><i style="background-image:url(../assets/waterfall.webp)"></i></div></div>
+    <div class="text">
+      <h2><a href="https://terrylinooo.github.io/sliderm.js/zh-tw/">Sliderm</a></h2>
+      <p>有 118 種特效的 JavaScript 輪播，這個立方體就是其中一種。</p>
+      <code dir="ltr">npm install sliderm</code>
+      <p class="links"><a class="go" href="https://terrylinooo.github.io/sliderm.js/zh-tw/">開始試玩</a> <a href="https://github.com/terrylinooo/sliderm.js">原始碼</a></p>
+    </div>
+  </article>
+
+  <article class="octane">
+    <div class="text">
+      <h2><a href="https://terrylinooo.github.io/laravel-octane-benchmark/">Laravel Octane Benchmark</a></h2>
+      <p>五種 PHP 伺服器，在相同的硬體上比較。工作負載不同，贏家也不同。</p>
+      <p class="links"><a class="go" href="https://terrylinooo.github.io/laravel-octane-benchmark/">看完整結果</a> <a href="https://github.com/terrylinooo/laravel-octane-benchmark">原始碼</a></p>
+    </div>
+    <div class="art"><ol class="race"><li style="--v:1.000"><span>OpenSwoole</span><i></i></li><li style="--v:0.704"><span>Swoole</span><i></i></li><li style="--v:0.448"><span>FrankenPHP</span><i></i></li><li style="--v:0.330"><span>RoadRunner</span><i></i></li><li style="--v:0.293"><span>PHP-FPM</span><i></i></li></ol><p>其中一項測試的每秒請求數：簡單路由、2 個 worker、128 個連線。</p></div>
+  </article>
+
+  <article class="autofill">
+    <div class="art" aria-hidden="true"><div class="form"><small>密碼</small><div class="field"><s></s></div><ul><li>terry@home <em>••••••••</em></li><li>terry@work <em>••••••••</em></li></ul></div></div>
+    <div class="text">
+      <h2><a href="https://terrylinooo.github.io/disableautofill.js/">disable&#8203;autofill.js</a></h2>
+      <p>讓 Chrome 不再自動填入你的表單欄位。</p>
+      <p class="links"><a class="go" href="https://terrylinooo.github.io/disableautofill.js/">試用示範</a> <a href="https://github.com/terrylinooo/disableautofill.js">原始碼</a></p>
+    </div>
+  </article>
+
+  <article class="mynote">
+    <div class="art" aria-hidden="true"><img src="../assets/mynote.webp" width="960" height="624" alt="" loading="lazy"></div>
+    <div class="text">
+      <h2><a href="https://terrylinooo.github.io/mynote/">Mynote</a></h2>
+      <p>寫給開發者的 WordPress 部落格佈景主題，支援 Markdown。</p>
+      <p class="links"><a class="go" href="https://terrylinooo.github.io/mynote/">閱讀文件</a> <a href="https://github.com/terrylinooo/mynote">原始碼</a></p>
+    </div>
+  </article>
+
+  <article class="psr">
+    <div class="art" aria-hidden="true"><div class="flip" dir="ltr"><pre>GET /posts HTTP/1.1
+Host: example.com
+Accept: text/html</pre><pre>HTTP/1.1 200 OK
+Content-Type: text/html
+
+&lt;h1&gt;Posts&lt;/h1&gt;</pre></div></div>
+    <div class="text">
+      <h2><a href="https://terrylinooo.github.io/psr-http/">PSR-HTTP</a></h2>
+      <p>PHP 的 HTTP 請求與回應，依照 PSR-7、PSR-15、PSR-17 實作。</p>
+      <p class="links"><a class="go" href="https://terrylinooo.github.io/psr-http/">閱讀文件</a> <a href="https://github.com/terrylinooo/psr-http">原始碼</a></p>
+    </div>
+  </article>
+
+  <article class="wheel">
+    <div class="art" aria-hidden="true"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="84"/><circle cx="100" cy="100" r="16"/><path d="M100 100V22" transform="rotate(0 100 100)"/><path d="M100 100V22" transform="rotate(45 100 100)"/><path d="M100 100V22" transform="rotate(90 100 100)"/><path d="M100 100V22" transform="rotate(135 100 100)"/><path d="M100 100V22" transform="rotate(180 100 100)"/><path d="M100 100V22" transform="rotate(225 100 100)"/><path d="M100 100V22" transform="rotate(270 100 100)"/><path d="M100 100V22" transform="rotate(315 100 100)"/></svg></div>
+    <div class="text">
+      <h2 lang="zh-Hant-TW"><a href="https://terrylinooo.github.io/ironman-game-2022/">重造會 Slide 的輪子</a></h2>
+      <p>鐵人賽教學：從零寫一個輪播，深入 JavaScript 和 CSS 模組化設計。</p>
+      <p class="links"><a class="go" href="https://terrylinooo.github.io/ironman-game-2022/">看範例</a> <a href="https://github.com/terrylinooo/ironman-game-2022">原始碼</a></p>
+    </div>
+  </article>
+
+  <article class="php">
+    <div class="text">
+      <h2 lang="zh-Hant-TW"><a href="https://github.com/terrylinooo/ironman-game#readme">PHP 大師之路</a></h2>
+      <p>鐵人賽教學：從設計模式、PSR 到發佈自己的 Composer 套件。</p>
+      <p class="links"><a class="go" href="https://github.com/terrylinooo/ironman-game#readme">看文章目錄</a></p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <p>Terry 也寫 3D 與 AI 研究的文章，並製作提供免費線上圖片工具的 PCDIY。</p>
+</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

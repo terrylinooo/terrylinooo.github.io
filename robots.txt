@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://terrylinooo.github.io/sitemap.xml
+Sitemap: https://terrylinooo.github.io/sliderm.js/sitemap.xml
+Sitemap: https://terrylinooo.github.io/shieldon/sitemap.xml

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="{{tag}}" dir="{{dir}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <meta name="theme-color" content="#0d0f14">
+  <link rel="canonical" href="{{url}}">
+  {{alternates}}
+  <link rel="icon" href="{{root}}assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{title}}">
+  <meta property="og:description" content="{{description}}">
+  <meta property="og:url" content="{{url}}">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Terry Lin","url":"https://terryl.in","sameAs":["https://github.com/terrylinooo"]}</script>
+  <link rel="preload" href="{{root}}assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{root}}assets/site.css">
+</head>
+<body>
+<header>
+  <h1>{{h1}}</h1>
+  <nav>
+    <a href="https://terryl.in/{{lang}}/blog">Blog</a>
+    <a href="https://pcdiy.com{{pcdiy}}">PCDIY</a>
+    <a href="https://github.com/terrylinooo">GitHub</a>
+    {{languages}}
+    <button type="button" id="motion" data-play="{{play}}" hidden>{{pause}}</button>
+  </nav>
+</header>
+
+<main>
+  <article class="shieldon">
+    <div class="art" aria-hidden="true"><div class="stack">{{layers}}<i class="dot " style="--x:24%;--y:64%;--d:0s;--stop:4"></i><i class="dot " style="--x:70%;--y:30%;--d:0.9s;--stop:3"></i><i class="dot " style="--x:46%;--y:78%;--d:1.7s;--stop:2"></i><i class="dot ok" style="--x:60%;--y:56%;--d:2.5s;--stop:-1"></i><i class="dot " style="--x:34%;--y:36%;--d:3.2s;--stop:4"></i><i class="dot " style="--x:80%;--y:70%;--d:3.9s;--stop:1"></i><i class="dot " style="--x:54%;--y:22%;--d:4.6s;--stop:0"></i><i class="dot " style="--x:20%;--y:84%;--d:5.3s;--stop:3"></i></div></div>
+    <div class="text">
+      <h2><a href="https://terrylinooo.github.io/shieldon/{{folder}}">Shieldon</a></h2>
+      <p>{{shieldon}}</p>
+      <code dir="ltr">composer require shieldon/shieldon</code>
+      <p class="links"><a class="go" href="https://terrylinooo.github.io/shieldon/{{folder}}">{{docs}}</a> <a href="https://github.com/terrylinooo/shieldon">{{source}}</a></p>
+    </div>
+  </article>
+
+  <article class="sliderm">
+    <div class="art" aria-hidden="true"><div class="cube"><i style="background-image:url({{root}}assets/kitten.webp)"></i><i style="background-image:url({{root}}assets/lighthouse.webp)"></i><i style="background-image:url({{root}}assets/lake.webp)"></i><i style="background-image:url({{root}}assets/forest.webp)"></i><i style="background-image:url({{root}}assets/street.webp)"></i><i style="background-image:url({{root}}assets/waterfall.webp)"></i></div></div>
+    <div class="text">
+      <h2><a href="https://terrylinooo.github.io/sliderm.js/{{folder}}">Sliderm</a></h2>
+      <p>{{sliderm}}</p>
+      <code dir="ltr">npm install sliderm</code>
+      <p class="links"><a class="go" href="https://terrylinooo.github.io/sliderm.js/{{folder}}">{{playground}}</a> <a href="https://github.com/terrylinooo/sliderm.js">{{source}}</a></p>
+    </div>
+  </article>
+
+  <article class="octane">
+    <div class="text">
+      <h2><a href="https://terrylinooo.github.io/laravel-octane-benchmark/">Laravel Octane Benchmark</a></h2>
+      <p>{{octane}}</p>
+      <p class="links"><a class="go" href="https://terrylinooo.github.io/laravel-octane-benchmark/">{{results}}</a> <a href="https://github.com/terrylinooo/laravel-octane-benchmark">{{source}}</a></p>
+    </div>
+    <div class="art"><ol class="race"><li style="--v:1.000"><span>OpenSwoole</span><i></i></li><li style="--v:0.704"><span>Swoole</span><i></i></li><li style="--v:0.448"><span>FrankenPHP</span><i></i></li><li style="--v:0.330"><span>RoadRunner</span><i></i></li><li style="--v:0.293"><span>PHP-FPM</span><i></i></li></ol><p>{{race}}</p></div>
+  </article>
+
+  <article class="autofill">
+    <div class="art" aria-hidden="true"><div class="form"><small>{{password}}</small><div class="field"><s></s></div><ul><li>terry@home <em>••••••••</em></li><li>terry@work <em>••••••••</em></li></ul></div></div>
+    <div class="text">
+      <h2><a href="https://terrylinooo.github.io/disableautofill.js/">disable&#8203;autofill.js</a></h2>
+      <p>{{autofill}}</p>
+      <p class="links"><a class="go" href="https://terrylinooo.github.io/disableautofill.js/">{{demo}}</a> <a href="https://github.com/terrylinooo/disableautofill.js">{{source}}</a></p>
+    </div>
+  </article>
+
+  <article class="mynote">
+    <div class="art" aria-hidden="true"><img src="{{root}}assets/mynote.webp" width="960" height="624" alt="" loading="lazy"></div>
+    <div class="text">
+      <h2><a href="https://terrylinooo.github.io/mynote/">Mynote</a></h2>
+      <p>{{mynote}}</p>
+      <p class="links"><a class="go" href="https://terrylinooo.github.io/mynote/">{{docs}}</a> <a href="https://github.com/terrylinooo/mynote">{{source}}</a></p>
+    </div>
+  </article>
+
+  <article class="psr">
+    <div class="art" aria-hidden="true"><div class="flip" dir="ltr"><pre>GET /posts HTTP/1.1
+Host: example.com
+Accept: text/html</pre><pre>HTTP/1.1 200 OK
+Content-Type: text/html
+
+&lt;h1&gt;Posts&lt;/h1&gt;</pre></div></div>
+    <div class="text">
+      <h2><a href="https://terrylinooo.github.io/psr-http/">PSR-HTTP</a></h2>
+      <p>{{psr}}</p>
+      <p class="links"><a class="go" href="https://terrylinooo.github.io/psr-http/">{{docs}}</a> <a href="https://github.com/terrylinooo/psr-http">{{source}}</a></p>
+    </div>
+  </article>
+
+  <article class="wheel">
+    <div class="art" aria-hidden="true"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="84"/><circle cx="100" cy="100" r="16"/><path d="M100 100V22" transform="rotate(0 100 100)"/><path d="M100 100V22" transform="rotate(45 100 100)"/><path d="M100 100V22" transform="rotate(90 100 100)"/><path d="M100 100V22" transform="rotate(135 100 100)"/><path d="M100 100V22" transform="rotate(180 100 100)"/><path d="M100 100V22" transform="rotate(225 100 100)"/><path d="M100 100V22" transform="rotate(270 100 100)"/><path d="M100 100V22" transform="rotate(315 100 100)"/></svg></div>
+    <div class="text">
+      <h2 lang="zh-Hant-TW"><a href="https://terrylinooo.github.io/ironman-game-2022/">重造會 Slide 的輪子</a></h2>
+      <p>{{wheel}}</p>
+      <p class="links"><a class="go" href="https://terrylinooo.github.io/ironman-game-2022/">{{examples}}</a> <a href="https://github.com/terrylinooo/ironman-game-2022">{{source}}</a></p>
+    </div>
+  </article>
+
+  <article class="php">
+    <div class="text">
+      <h2 lang="zh-Hant-TW"><a href="https://github.com/terrylinooo/ironman-game#readme">PHP 大師之路</a></h2>
+      <p>{{php}}</p>
+      <p class="links"><a class="go" href="https://github.com/terrylinooo/ironman-game#readme">{{articles}}</a></p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <p>{{footer}}</p>
+</footer>
+<script src="{{root}}assets/site.js"></script>
+</body>
+</html>
